@@ -1,0 +1,38 @@
+{
+  "name": "academic-humanizer-for-research",
+  "version": "0.4.0",
+  "description": "State-of-the-art academic humanizer for research papers, A* manuscripts, theses, rebuttals, and NSF/NIH grant proposals. Better than generic paraphrasers (QuillBot, etc.): preserves equations, citations, and calibrated hedging across any coding agent IDE.",
+  "type": "module",
+  "bin": {
+    "academic-humanizer-for-research": "./bin/cli.js",
+    "academic-humanizer": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    ".claude-plugin/",
+    "humanizer.skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "academic-humanizer",
+    "research-paper",
+    "manuscript",
+    "humanizer",
+    "claude-code",
+    "claude-plugin",
+    "codex",
+    "cursor",
+    "opencode",
+    "antigravity",
+    "nsf",
+    "nih",
+    "latex",
+    "quillbot-alternative"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

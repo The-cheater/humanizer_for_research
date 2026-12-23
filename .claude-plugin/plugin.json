@@ -1,0 +1,20 @@
+{
+  "name": "academic-humanizer-for-research",
+  "version": "0.4.0",
+  "description": "State-of-the-art academic humanizer for A* research papers, conference manuscripts, theses, reviewer rebuttals, and NSF/NIH grant proposals. Preserves all numbers, equations, operational terms, and citations while eliminating classic and 2025-2026 frontier AI tells.",
+  "author": {
+    "name": "AIScientists-Dev"
+  },
+  "license": "MIT",
+  "keywords": [
+    "academic-writing",
+    "research-paper",
+    "manuscript",
+    "humanizer",
+    "claude-code",
+    "grant-proposal",
+    "latex",
+    "scholarly-editing"
+  ],
+  "skills": "./skills/"
+}
